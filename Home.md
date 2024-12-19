@@ -29,7 +29,7 @@ Welcome to the PubilcRepo wiki!
 ↓を参考にして書いてね。
 
 wi の参照
-#100
+#1
 #200
 #400
 
